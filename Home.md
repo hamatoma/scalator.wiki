@@ -10,7 +10,7 @@ Therefore the following is in German
 ```
 dpkg -i scalator*.deb
 ```
-# Windows:
+### Windows:
 * Herunterladen einer *.zip-Datei von https://github.com/hamatoma/scalator/blob/main/win10
 * Entpacken auf dem Windows-Rechner
 * Verknüpfung der enthaltenen scalator.exe-Datei auf den Desktop legen
